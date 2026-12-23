@@ -101,7 +101,7 @@ I built this project to create a simple solution that anyone can use immediately
 
 ## 👨‍💻 Developer
 
-**Natthaphum Saninj ak**  
+**Natthaphum Saninjak**  
 Computer Science Student, Kasetsart University
 
 - GitHub: [@poomarewe](https://github.com/poomarewe)
